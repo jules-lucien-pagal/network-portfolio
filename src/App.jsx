@@ -17,13 +17,13 @@ function App() {
   <a href="#contact">Contact</a>
 
   <a
-    href="/10_2026_JLP_Net_Sec.pdf"
-    target="_blank"
-    rel="noopener noreferrer"
-    className="cv-link"
-  >
-    CV ↗
-  </a>
+  href={`${import.meta.env.BASE_URL}10_2026_JLP_Net_Sec.pdf`}
+  target="_blank"
+  rel="noopener noreferrer"
+  className="cv-link"
+>
+  CV ↗
+</a>
 </nav>
       </header>
 
