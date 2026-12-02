@@ -37,7 +37,7 @@ function App() {
     </p>
 
     <h1 id="hero-title">
-      Engineering <span>secure & resilient</span> networks.
+      Engineering <span>Secure & Resilient</span> Networks.
     </h1>
 
     <p className="hero-description">
