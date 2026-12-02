@@ -9,15 +9,15 @@ function App() {
 
        <nav>
   <a href="#about">About</a>
-  <a href="#education">Education</a>
+  <a href="#education">Education & Training</a>
   <a href="#certifications">Certifications</a>
-  <a href="#experience">Experience</a>
+  <a href="#experience">Experiences</a>
   <a href="#skills">Skills</a>
   <a href="#projects">Projects</a>
-  <a href="#contact">Contact</a>
+  <a href="#contact">Contacts</a>
 
   <a
-  href={`${import.meta.env.BASE_URL}10_2026_JLP_Net_Sec.pdf`}
+  href={`${import.meta.env.BASE_URL}2027_Jules_Lucien_PAGAL_FR.pdf`}
   target="_blank"
   rel="noopener noreferrer"
   className="cv-link"
@@ -42,13 +42,13 @@ function App() {
     </p>
 
     <h2>
-      Network & Security Engineer
+      Network & Security Engineer | Architecture & Infrastructure
     </h2>
 
     <p>
-      I design, implement and troubleshoot enterprise network
-      and security infrastructures, with a strong focus on
-      Routing & Switching with Cisco & Juniper [Lan & Wan] - Network Security [Palo Alto & Fortigate]
+      Network & Security Engineer with 11 years of experience in Designing - Integrating - Securing and Operating Complex Network and System Infrastructures.
+      Strong expertise in LAN & WAN networking environments: Cisco – Juniper | Security: Fortinet – Palo Alto | Virtualization & Systems: VMware | Linux & Windows |
+      I cover the full lifecycle: Architecture Definition – HLD/LLD Documentation – Deployment Acceptance Testing (UAT/FAT) – Production Rollout – Operational and Security Maintenance (MCO/MCS) and L2/L3 Support.
     </p>
   </section>
 
@@ -83,8 +83,7 @@ function App() {
           </p>
 
           <h3>
-            École Supérieure des Ingénieurs
-            de l’Afrique Centrale
+            École Supérieure des Ingénieurs de l’Afrique Centrale
           </h3>
 
           <p>
@@ -111,8 +110,7 @@ function App() {
           </h3>
 
           <p>
-            Udemy training : CCIE EI · PCNSE · LTM ·
-            Cisco Nexus · Microsoft Azure · AWS
+            Udemy training : CCIE EI - PCNSE - LTM - Cisco Nexus - Microsoft Azure - AWS
           </p>
         </div>
 
@@ -154,12 +152,11 @@ function App() {
           </p>
 
           <h3>
-            CCNP Enterprise
+            CCNP Enterprise [ENCOR + ENARSI]
           </h3>
 
           <p>
-            Enterprise networking, advanced routing,
-            switching and network infrastructure.
+            Enterprise Networking - Advanced routing Switching and Network Infrastructure
           </p>
 
           <span className="certification-status">
@@ -170,11 +167,39 @@ function App() {
 
       </article>
 
+      <article className="certification-card featured-cert">
 
+  <div className="certification-number">
+    02
+  </div>
+
+  <div className="certification-content">
+
+    <p className="certification-vendor">
+      JUNIPER NETWORKS
+    </p>
+
+    <h3>
+      JNCIS-SP
+    </h3>
+
+    <p>
+      Service Provider Routing and Switching - Professional level Certification covering 
+      Juniper Routing and Switching Technologies
+    </p>
+
+    <span className="certification-status">
+      PROFESSIONAL
+    </span>
+
+  </div>
+
+</article>
+      
       <article className="certification-card">
 
         <div className="certification-number">
-          02
+          03
         </div>
 
         <div className="certification-content">
@@ -188,42 +213,11 @@ function App() {
           </h3>
 
           <p>
-            Junos operating system, routing fundamentals
-            and Juniper networking technologies.
+            Junos Operating System - Routing Fundamentals and Juniper Networking Technologies.
           </p>
 
           <span className="certification-status">
             ASSOCIATE
-          </span>
-
-        </div>
-
-      </article>
-
-
-      <article className="certification-card">
-
-        <div className="certification-number">
-          03
-        </div>
-
-        <div className="certification-content">
-
-          <p className="certification-vendor">
-            FORTINET
-          </p>
-
-          <h3>
-            Fortinet NSE 4
-          </h3>
-
-          <p>
-            Network security, FortiGate administration,
-            firewall policies and security operations.
-          </p>
-
-          <span className="certification-status">
-            NETWORK SECURITY
           </span>
 
         </div>
@@ -240,20 +234,19 @@ function App() {
         <div className="certification-content">
 
           <p className="certification-vendor">
-            PEOPLECERT
+            FORTINET
           </p>
 
           <h3>
-            ITIL 4
+            Fortinet NSE 4
           </h3>
 
           <p>
-            IT service management, service value systems
-            and modern IT management practices.
+            Network security - FortiGate Administration - Firewall Policies and Security Operations
           </p>
 
           <span className="certification-status">
-            IT SERVICE MANAGEMENT
+            NETWORK SECURITY
           </span>
 
         </div>
@@ -270,6 +263,35 @@ function App() {
         <div className="certification-content">
 
           <p className="certification-vendor">
+            PEOPLECERT
+          </p>
+
+          <h3>
+            ITIL v4
+          </h3>
+
+          <p>
+            IT Service Management - Service Value Systems and Modern IT Management Practices
+          </p>
+
+          <span className="certification-status">
+            IT SERVICE MANAGEMENT
+          </span>
+
+        </div>
+
+      </article>
+
+
+      <article className="certification-card">
+
+        <div className="certification-number">
+          06
+        </div>
+
+        <div className="certification-content">
+
+          <p className="certification-vendor">
             ISC2
           </p>
 
@@ -278,8 +300,7 @@ function App() {
           </h3>
 
           <p>
-            Cybersecurity fundamentals, security principles,
-            network security and incident response concepts.
+            Cybersecurity Fundamentals - Security Principles - Network Security and Incident Response Concepts.
           </p>
 
           <span className="certification-status">
@@ -293,7 +314,7 @@ function App() {
        <article className="certification-card">
 
         <div className="certification-number">
-          06
+          07
         </div>
 
         <div className="certification-content">
@@ -307,7 +328,7 @@ function App() {
           </h3>
 
           <p>
-            Offensive Security, Application Penetration Testing
+            Offensive Security - Application Penetration Testing
           </p>
 
           <span className="certification-status">
@@ -321,7 +342,7 @@ function App() {
       <article className="certification-card">
 
         <div className="certification-number">
-          07
+          08
         </div>
 
         <div className="certification-content">
@@ -335,7 +356,7 @@ function App() {
           </h3>
 
           <p>
-            Offensive Security, Network Security Practitioner
+            Offensive Security - Network Security Practitioner
           </p>
 
           <span className="certification-status">
@@ -349,7 +370,7 @@ function App() {
        <article className="certification-card">
 
         <div className="certification-number">
-          08
+          09
         </div>
 
         <div className="certification-content">
@@ -363,7 +384,7 @@ function App() {
           </h3>
 
           <p>
-            Offensive Security, Social Engineering Defense Practitioner
+            Offensive Security - Social Engineering Defense Practitioner
           </p>
 
           <span className="certification-status">
@@ -400,7 +421,7 @@ function App() {
       <article className="experience-card">
 
         <div className="experience-date">
-          APR 2026 — PRESENT
+          APR 2026 — OCT 2026
         </div>
 
         <div className="experience-content">
@@ -415,27 +436,35 @@ function App() {
 
           <ul>
             <li>
-              MCO & MCS of MPLS L2/L3 backbone infrastructure.
+              Perform operational and security maintenance (MCO/MCS) on the L2/L3 MPLS backbone infrastructure [VR | VRF | IS-IS | BGP | IP SLA | Routing Policies | VPNv4/v6 | IPFIX | ACLs]
             </li>
 
             <li>
-              N2 incident management and escalation to operators
-              and hosting providers.
+              Handle L2 incidents and manage escalations with carriers and hosting providers
             </li>
 
             <li>
-              Deployment preparation, impact analysis and rollback
-              planning for network equipment.
+              Prepare configuration acceptance tests (UAT/FAT) for network equipment ahead of production rollouts
             </li>
 
             <li>
-              Network configuration backups, restoration and change
-              management.
+              Assess deployment impacts and ensure reliable rollback procedures in the event of an outage
             </li>
 
             <li>
-              IP address management and network equipment urbanization
-              using Efficient IP.
+              Collaborate with the Architecture & Technical Engineering team based on Technical Architecture Documents (DATs)
+            </li>
+            <li>
+              Manage configuration backups and restorations for network devices
+            </li>
+            <li>
+              Author technical documentation: | Diagrams | Intervention Reports |
+            </li>
+            <li>
+              Manage change requests on backbone network equipment
+            </li>
+            <li>
+              Document/urbanize network assets and manage IP addresses using EfficientIP
             </li>
           </ul>
 
@@ -462,19 +491,22 @@ function App() {
 
           <ul>
             <li>
-              MCO & MCS of IT infrastructure.
+              Support the client in overhauling their IT infrastructure
             </li>
 
             <li>
-              N2 / N3 incident support.
+             Update network architectures and IP segmentation
             </li>
 
             <li>
-              Contribution to network design and deployment projects.
+              Prepare deployment acceptance tests (UAT/FAT) and configure network/security equipment
             </li>
 
             <li>
-              Technology monitoring and technical support.
+              Maintain operational and security conditions (MCO/MCS) of the IT infrastructure
+            </li>
+            <li>
+              Conduct technology watch and provide L2/L3 support
             </li>
           </ul>
 
@@ -496,33 +528,57 @@ function App() {
           </p>
 
           <h3>
-            Network & Security Engineer · Systems Administrator
+            Network & Security Engineer | Systems Administrator
           </h3>
 
+          <p> --- Build --- </p>  
           <ul>
             <li>
-              Design and documentation of HLD / LLD network and
-              security architectures.
+              Maintain operational and security conditions (MCO & MCS) of the IT infrastructure
             </li>
 
             <li>
-              Deployment, testing and production of network and
-              security infrastructures.
+              Author architecture documents (HLD and LLD) [Architecture diagrams | IP segmentation | Flow matrix]
             </li>
 
             <li>
-              Administration of FortiGate and Palo Alto firewalls,
-              including routing, policies, VPN and clustering.
+              Deployment acceptance testing (UAT/FAT) – Production rollout – Documentation
+            </li>
+            <p> --- Run (L2 & L3 Support) --- </p>
+
+            <li>
+              Maintain operational and security conditions [MCO & MCS]
             </li>
 
             <li>
-              LAN / WAN environments including MPLS, DMVPN, VRF,
-              OSPF, BGP and VPNv4.
+              Manage firewalls [FortiGate & Palo Alto] | Routing & Policies |
             </li>
-
             <li>
-              Administration of Linux and Windows Server environments
-              and automation using Bash, Python and PowerShell.
+              Monitor the infrastructure and conduct technology watch
+            </li>
+            <li>
+              Migrate network and security equipment (Routers – Switches – Firewalls)
+            </li>
+            <li>
+              LAN & WAN: | MPLS | DMVPN | VRF | OSPF | BGP | IP SLA | Routing Policies | VPNv4 | NAC (802.1X – RADIUS – TACACS+) |
+            </li>
+            <li>
+              Manage FortiGate & Palo Alto firewalls: | Firewall rule/flow openings | Routing | IPSec VPN – Remote Access | Clustering | Backups | Updates & Upgrades |
+            </li>
+            <li>
+              Write operational procedures and conduct knowledge transfer
+            </li>
+            <li>
+              Administer servers [Linux & Windows]
+            </li>
+            <li>
+              Scripting: | Bash | Python | PowerShell |
+            </li>
+            <li>
+              Backup and Restore data using NetBackup
+            </li>
+            <li>
+             Harden Operating Systems through security patch management
             </li>
           </ul>
 
@@ -546,30 +602,39 @@ function App() {
           <h3>
             Network & Security Engineer
           </h3>
-
+          
+          <p> --- Build --- </p>
           <ul>
             <li>
-              Network and security infrastructure deployment,
-              testing and documentation.
+              Segment the network and define VLANs | Design the Network Traffic Flow Matrix
             </li>
 
             <li>
-              N2 / N3 operational support and infrastructure
-              monitoring.
+              Receive IT equipment and validate compliance with technical requirements
             </li>
 
             <li>
-              Administration of FortiGate, FirePower and ASA
-              firewalls.
+              Deploy configurations – Tests – Documentations
+            </li>
+           <p> --- RUN (N2 & N3 Support) --- </p>
+            <li>
+              Ensure Operational and Security Maintenance (MCO & MCS)
             </li>
 
             <li>
-              Hardware upgrades and maintenance of routers,
-              switches and firewalls.
+              Monitor infrastructure performance and conduct technology watch
             </li>
-
-            <li>
-              Security hardening through security patch management.
+             <li>
+              Perform hardware upgrades on Network and Security equipment [Routers | Switches | Firewalls]
+            </li>
+             <li>
+              Manage Firewalls [FortiGate | Firepower & ASA]: Routing & Security Policies
+            </li>
+             <li>
+              Write technical procedures and documentation, and transfer knowledge to operational teams
+            </li>
+             <li>
+              Harden operating systems through security patch management
             </li>
           </ul>
 
@@ -869,7 +934,7 @@ function App() {
     className="section contact"
   >
     <p className="section-label">
-      07 — CONTACT
+      07 — CONTACTS
     </p>
 
     <h2>
@@ -877,8 +942,10 @@ function App() {
     </h2>
 
     <p>
-      Interested in networking, cybersecurity or infrastructure?
-      Feel free to connect with me.
+      Interested in Networking - Cybersecurity or Infrastructure ?
+      </p>
+      <p>
+      Feel free to connect with Me and share your Project
     </p>
 
     <div className="hero-buttons">
@@ -905,7 +972,7 @@ function App() {
         rel="noreferrer"
         className="button primary"
       >
-        My Labs On Github
+        Github Labs & Projects
       </a>
        <a
         
@@ -913,7 +980,7 @@ function App() {
         rel="noreferrer"
         className="button primary"
       >
-        Call Me At : (+33)758797804
+        Mobile & Whatsapp : (+33) 758797804
       </a>
     </div>
 
@@ -921,7 +988,7 @@ function App() {
 
 </main>
       <footer>
-        <p>© 2026 — Network & Cybersecurity Engineer</p>
+        <p>© 2026 — Network & Cybersecurity Engineer | Architecture & Infrastructure </p>
       </footer>
     </div>
   )
