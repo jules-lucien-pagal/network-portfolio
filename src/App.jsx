@@ -29,6 +29,54 @@ function App() {
 
       <main>
 
+<section className="hero" aria-labelledby="hero-title">
+  <div className="hero-content">
+
+    <p className="hero-subtitle">
+      NETWORK & SECURITY ENGINEER | 11+ YEARS EXPERIENCE
+    </p>
+
+    <h1 id="hero-title">
+      Engineering <span>secure & resilient</span> networks.
+    </h1>
+
+    <p className="hero-description">
+      Designing - Integrating - Securing and Operating Complex Enterprise Network Infrastructures.
+
+      Specialized in LAN/WAN - MPLS - BGP - OSPF - IS-IS | Network Architecture and Enterprise Security Solutions.
+    </p>
+
+    <div className="hero-buttons">
+      <a href="#projects" className="button primary">
+        Explore Projects →
+      </a>
+
+      <a
+        href={`${import.meta.env.BASE_URL}2027_Jules_Lucien_PAGAL_FR.pdf`}
+        target="_blank"
+        rel="noopener noreferrer"
+        className="button secondary"
+      >
+        Download CV ↗
+      </a>
+    </div>
+
+  </div>
+
+  <div className="hero-visual" aria-hidden="true">
+    <div className="network-line line-1"></div>
+    <div className="network-line line-2"></div>
+    <div className="network-line line-3"></div>
+    <div className="network-line line-4"></div>
+
+    <div className="network-node node-center">CORE</div>
+    <div className="network-node node-top">WAN</div>
+    <div className="network-node node-left">SEC</div>
+    <div className="network-node node-right">DC</div>
+    <div className="network-node node-bottom">EDGE</div>
+  </div>
+</section>
+
   {/* ==============================
       ABOUT
       ============================== */}
